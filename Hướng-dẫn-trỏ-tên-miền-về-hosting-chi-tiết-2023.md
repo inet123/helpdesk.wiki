@@ -1,0 +1,3 @@
+Trỏ tên miền về hosting là bước quan trọng trong việc kết nối tên miền của bạn với hosting. Khi bạn có tên miền mới, bạn cần trỏ nó về một địa chỉ IP của máy chủ lưu trữ web để trang web có thể hoạt động được trên Internet. Có một số cách để trỏ tên miền về hosting như trỏ tên miền về host bằng địa chỉ IP hay bằng Namesever. Tùy thuộc vào nhà cung cấp dịch vụ tên miền và hosting của bạn, bạn sẽ chọn cách trỏ phù hợp. 
+
+Xem thêm: https://helpdesk.inet.vn/knowledgebase/huong-dan-tro-ten-mien-ve-hosting
