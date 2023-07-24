@@ -1,0 +1,3 @@
+Ladipage là một nền tảng thiết kế, xây dựng landing page quen thuộc với những người làm website. Việc thiết kế và xuất bản landing page trên nền tảng này rất đơn giản và dễ thực hiện. Tuy nhiên, để landing page có thể hoạt động được, chúng ta cần phải trỏ tên miền về trang Ladipage. Vậy, làm thế nào để trỏ tên miền iNET về hosting của Ladipage? Hãy tham khảo hướng dẫn chi tiết trong bài viết dưới đây nhé.
+
+Xem thêm:https://helpdesk.inet.vn/knowledgebase/tro-ten-mien-inet-ve-hosting-cua-ladipage
