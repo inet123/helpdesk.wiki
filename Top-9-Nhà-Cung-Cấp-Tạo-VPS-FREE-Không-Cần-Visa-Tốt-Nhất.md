@@ -1,0 +1,2 @@
+VPS (Virtual Private Server) miễn phí là dịch vụ cung cấp cho người dùng một môi trường máy chủ ảo trên internet mà không yêu cầu phải trả tiền. Tức là bạn sẽ được cung cấp một tài khoản đăng nhập và một môi trường máy chủ ảo tương tự như một máy chủ thật, nhưng được quản lý trên một máy chủ lớn hơn và được chia sẻ với nhiều người dùng khác.
+Xem thêm: https://helpdesk.inet.vn/blog/cach-tao-vps-free-khong-can-visa
